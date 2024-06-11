@@ -9,4 +9,4 @@ Ubuntu Vanilla itself is p**lanned unofficial remix on Ubuntu** which using conc
 
 So, in this wiki it will help you to **build your own Ubuntu Vanilla ISO** for installation and **this build are 100% free to do anything you want with Vanilla feelings** as we see the original **Fedora Workstation** which coming with vanilla software and we can do what **Fedora Workstation looks like** on Ubuntu Vanilla. In this build we will use an `vanilla-gnome-desktop` instead `ubuntu-gnome-desktop`.
 
-Let's get started!
+Let's get started! Read the "Build" page to get started it.
